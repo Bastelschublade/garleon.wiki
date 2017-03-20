@@ -1,5 +1,5 @@
-* [Home](https://github.com/sarbot/garleon/wiki)
-* [Story](https://github.com/sarbot/garleon/wiki/story)
+1.  [Home](https://github.com/sarbot/garleon/wiki)
+1.  [Story](https://github.com/sarbot/garleon/wiki/story)
 * * [Fraktionen](https://github.com/sarbot/garleon/wiki/fraktionen)
 * * [Namen](https://github.com/sarbot/garleon/wiki/namen)
 * * [NPCS](https://github.com/sarbot/garleon/wiki/npcs)
