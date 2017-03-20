@@ -18,5 +18,5 @@
     * [[Items]]
     * [[Interface]]
 * [[Sound]]
-    * [[Musik|Sound#Musik]]
-    * [[Effekte|Sound#Effekte]]
+    * [[Musik|Sound#musik]]
+    * [[Effekte|Sound#effekte]]
