@@ -4,7 +4,8 @@
     * [Namen](https://github.com/sarbot/garleon/wiki/namen)
     * [NPCS](https://github.com/sarbot/garleon/wiki/npcs)
       * [Geldor Fuxfell](https://github.com/sarbot/garleon/wiki/geldor-fuxfell)
-1. [Welt](https://github.com/sarbot/garleon/wiki/welt)
-* * [Setting](https://github.com/sarbot/garleon/wiki/setting)
-* * [Karte](https://github.com/sarbot/garleon/wiki/karte)
+* [Welt](https://github.com/sarbot/garleon/wiki/welt)
+    * [Setting](https://github.com/sarbot/garleon/wiki/setting)
+    * [Karte](https://github.com/sarbot/garleon/wiki/karte)
+    * [[Karte]]
 
