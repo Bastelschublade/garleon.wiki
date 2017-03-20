@@ -1,0 +1,1 @@
+wie maus/tastatur/touch/controller (zielplatform?)
