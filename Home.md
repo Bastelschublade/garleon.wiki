@@ -4,7 +4,7 @@
 
 **Web Version zum mitverfolgen**
 
-Solange es noch möglich ist das Spiel als html zu exportieren werde ich gelegentlich eine Webapp hochladen, wo das Spiel zum testen über den Browser gespielt werden kann. Langfristig ist aber eine Installation auf Desktop/Android notwendig fürchte ich.
+Solange es noch möglich ist das Spiel als html zu exportieren werde ich gelegentlich eine Webapp hochladen, wo das Spiel zum testen über den Browser gespielt werden kann. Langfristig ist aber eine Installation auf Desktop/Android notwendig fürchte ich.[Zum Spiel...](http://sarbot.de/games/garleon/)
 
 # Aktuell
 Das Setting ist eine offene Welt (Inseln / Küste) in der 3 Fraktionen + Wildnis über die Himmelsrichtung verteilt ist. Man soll für jede Fraktion questen können um sich in der jeweiligen Fraktion hochzuarbeiten (Ruf).
