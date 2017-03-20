@@ -1,1 +1,1 @@
-test
+[Home](https://github.com/sarbot/garleon/wiki)
