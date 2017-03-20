@@ -1,27 +1,67 @@
 # Kampffähigkeiten
 
 * Fernkampf (Bögen, Armbrüste)
+
 * Magische Rituale (Kampf)
+
+Vorbereitete Magische Rituale können im Kampf eingesetzt werden. Sie sind mächtig, aber nur in kleinen Menge verfügbar. Je höher dieser Skill desto schneller laden die Fähigkeiten durch und umso größer fallen Radius oder Schaden aus.
+
 * Parade
+
 * Schusswaffen
+
 * Schwertkampf
+
 * Stabwaffen (Speere)
+
 * Stumpfe Waffen 
+
 * Waffenloser Nahkampf
+
 * Wurfwaffen
 
 # Sonstige Fähigkeit
 
 * Magische Rituale (andere)
+
+Hierunter sind Magische Rituale zu verstehen, die Effekte haben mit denen dem Gegner kein Schaden zugefügt werden kann.
+
 * Magische Rituale (Zauberherstellung)
+
+Der Magier kann magische Rituale vor einem Kampf vorbereiten. Unterschiedliche Zauber benötigen dabei unterschiedliche Gegenstände zur Vorbereitung. Einige Magische Rituale benötigen sogar Menschen- oder Monsteropfer.
+
 * Schlösser knacken
+
+Mit diesem Skill lassen sich Truhen und Türen öffnen, die anderweitig verschlossen wären. Je höher der Skill umso schneller ist die Tür geöffnet.
+
 * Schleichen
+
 * Handeln
+
 * Überzeugen
+
 * Verstecken
+
+Spieler und NPCs mit dieser Fähigkeit können sich verstecken und effektive Überraschungsattacken wirken. Je höher der Skill umso geringer die Wahrscheinlichkeit, dass der Spieler entdeckt wird und so höher der Schadensbonus.
+
 * Orientierung
+
+Erhält der Spieler einen Quest, wird dem Spieler angezeigt in welcher Richtung der Ort liegt. Je höher der Skill umso genauer der Hinweis. Bei niedrigem Wert werden nur die Richtungen oben, unten, links und rechts angezeigt. Bei höherem Skill werden die Richtigungen genauer angezeigt. 
+
+Denkbar wäre auch den Spieler in eine falsche Richtung zu lenken. Je höher der Skill desto geringer die Wahrscheinlichkeit, dass der Spieler zufällig in eine falsche Richtung geschickt wird.
+
 * Abrichten
+
+Abrichten von Mobs. Je stärker der Mob, umso höher ist die Vorraussetzung für den Abrichtenwert. 
+
 * Heilen
+
+Hierunter ist heilen mit nichtmagischen Ressourcen zu verstehen.
+
 * Schmiedekunst
+
+Reperatur von Waffen und Rüstungen.
+
 * Diebstahl
+
 * Fallenstellen
