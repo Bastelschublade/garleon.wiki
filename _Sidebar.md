@@ -8,4 +8,5 @@
     * [[Setting]]
     * [[Karte]]
 * [[Gameplay]]
+    * [[Kampfsystem]]
     * [[Fähigkeiten]]
