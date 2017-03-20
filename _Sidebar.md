@@ -1,5 +1,4 @@
 * [[Home]]
-[[Home#wichtige-fragen|Fragen]]
 * [[Story]]
     * [[Fraktionen]]
     * [[Namen]]
@@ -19,5 +18,5 @@
     * [[Items]]
     * [[Interface]]
 * [[Sound]]
-    * [[Musik]]
-    * [[Effekte]]
+    * [[Musik|Sound#Musik]]
+    * [[Effekte|Sound#Effekte]]
