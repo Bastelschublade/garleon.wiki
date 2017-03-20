@@ -32,7 +32,7 @@ Der Magier kann magische Rituale vor einem Kampf vorbereiten. Unterschiedliche Z
 
 * Schlösser knacken
 
-Mit diesem Skill lassen sich Truhen und Türen öffnen, die anderweitig verschlossen wären. Je höher der Skill umso schneller ist die Tür geöffnet.
+Mit diesem Skill lassen sich Truhen und Türen öffnen, die anderweitig verschlossen wären. Je höher der Skill umso schneller ist die Tür geöffnet. (lukas: ich fänds geiler wenn man ne chance hat zu knacken, je nachdem wie schwer das schloss und wie hoch der skill sozusagen würflen mit erschwernis)
 
 * Schleichen
 
@@ -50,9 +50,12 @@ Erhält der Spieler einen Quest, wird dem Spieler angezeigt in welcher Richtung 
 
 Denkbar wäre auch den Spieler in eine falsche Richtung zu lenken. Je höher der Skill desto geringer die Wahrscheinlichkeit, dass der Spieler zufällig in eine falsche Richtung geschickt wird.
 
+Lukas: Find ich ne gute idee dass man für die quests hinweise kriegt, die man sich sonst erschließen / suchen / erfragen muss. Es könnte auch ne notiz auf einer Map geben, bzw. insgesamt könnte die map iwie mit dem orientieren skill verknüpft werden (größerer aufdeckradius gegen kriegsnebel oder so)
+
 * Abrichten
 
 Abrichten von Mobs. Je stärker der Mob, umso höher ist die Vorraussetzung für den Abrichtenwert. 
+(Auch nice würd ich aber aufschieben, da mob kontrolle ne menge arbeit ist)
 
 * Heilen
 
