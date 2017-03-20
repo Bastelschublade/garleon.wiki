@@ -1,5 +1,5 @@
 * [[Home]]
-[[Home#wichtige-fragen]]
+[[Home#wichtige-fragen|Fragen]]
 * [[Story]]
     * [[Fraktionen]]
     * [[Namen]]
