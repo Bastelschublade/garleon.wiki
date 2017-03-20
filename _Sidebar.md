@@ -13,6 +13,7 @@
     * [[Steuerung]]
     * [[Kampfsystem]]
     * [[Fähigkeiten]]
+    * [[Skillung]]
 * [[Grafik]]
     * [[Tiles]]
     * [[Humans]]
