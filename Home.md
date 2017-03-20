@@ -1,5 +1,7 @@
-So wir haben schon mal mit Inhalten losgelegt und die Wiki etwas Strukturiert. Wer nach dem registrieren auf der Seite den Fehler "Flagged User" bekommt einfach auf den Kontakt link und n Einzeiler "Hey, i'm not a Robot please unflagg me." abschicken. Stunde später sollte es spätestens laufen.
+**Flagged Error nach Registrierung**
+> So wir haben schon mal mit Inhalten losgelegt und die Wiki etwas Strukturiert. Wer nach dem registrieren auf der Seite den Fehler "Flagged User" bekommt einfach auf den Kontakt link und n Einzeiler "Hey, i'm not a Robot please unflagg me." abschicken. Stunde später sollte es spätestens laufen.
 
+**Web Version zum mitverfolgen**
 Solange es noch möglich ist das Spiel als html zu exportieren werde ich gelegentlich eine Webapp hochladen, wo das Spiel zum testen über den Browser gespielt werden kann. Langfristig ist aber eine Installation auf Desktop/Android notwendig fürchte ich.
 
 # Aktuell
