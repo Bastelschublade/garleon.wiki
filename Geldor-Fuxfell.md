@@ -1,0 +1,1 @@
+Sir Geldor Fuxfell ist der Generalkonsul der Kolonie. 
