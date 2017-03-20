@@ -8,4 +8,4 @@
     * [[Setting]]
     * [[Karte]]
 * [[Gameplay]]
-    * [[Faehigkeiten]]
+    * [[Fähigkeiten]]
