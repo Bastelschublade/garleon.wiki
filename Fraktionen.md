@@ -1,0 +1,3 @@
+# Piraten
+# Kolonialisten
+# Eingeborene
