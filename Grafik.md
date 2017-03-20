@@ -1,0 +1,9 @@
+# Perspektive
+Für ein RPG fänd ich eine einfache Draufsicht wie bei Pokemon oder GTA2 in Ordnung, cooler fände ich aber ne isometrische Ansicht also diagonale Kacheln, die eine Perspektive vortäuschen allerdings ohne die Kamera frei zu schwenken. Vom Style her ziemlich cool fänd ich sowas:
+http://flarerpg.org/
+Allerdings wäre ein Spiel in der Grafik nicht so einfach als Browsergame umzusetzen eher als installierbares Spiel für PC / Handy
+
+# Design
+Soll die Grafik komplett selbst gemacht sein? Oder auf freien Models aufbauen zB sowas:
+http://opengameart.org/content/barricade-tiles
+Wenn selbst gemacht, wirds warscheinlich entweder auf Pixelart mit Paint und Co oder auf comic-stil hinauslaufen, der weniger perspektivisch wäre.
