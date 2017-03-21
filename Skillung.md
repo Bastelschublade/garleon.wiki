@@ -5,3 +5,5 @@ Killt man einen verliert man 3 bei der fraktion, kriegt aber dafür 5 bei einer 
 
 Dann kann man überlegen, ob man überall ein bisschen machen will und zB 3 verschiedene bonus Fähigkeiten aller fraktionen, oder voll auf einen Fixieren, oder einen Bekämpfen und die beiden anderen Mischen... Fänds geil wenn sozusagen die Fraktion für die man am meisten tut, auch am meisten einfluss auf die Charakterentwicklung hat.
 Und das Vereinen von Ruf und XP erleichtert am Anfang das Balancing.
+
+Das man durch stufenaufstieg gelegentlich Basiswerte skillen kann muss ja nicht ausbleiben. Außerdem fänd ichs geil wenn wir die Fähigkeiten mit den Stats koppeln (wie DSA) aber die Fähigkeitsboni an sich durchs Nutzen steigern.. wer viel schleicht wird besser im schleichen (wie morrowind) 
