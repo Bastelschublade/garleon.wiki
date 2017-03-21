@@ -68,3 +68,6 @@ Reperatur von Waffen und Rüstungen.
 * Diebstahl
 
 * Fallenstellen
+
+
+Fähigkeiten sollten sich durchs verwenden passiv mitskillen, außerdem sollten Basiswerte mit einfließen (wie bei dsa wobei vlt. 2 reichen). Diskussion und Details dazu auf der Seite [[Skillung]]
