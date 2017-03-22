@@ -1,4 +1,7 @@
-# Kampffähigkeiten
+# Kampftalente
+
+> Ich hab die ehemals "Fähigkeiten" mal in Talente umbenannt, damit wir die Aktiven Dinge wie "Feuerball, Rundumschlag, Sprinten" als Fähigkeiten bezeichnen können. Kampftalente werden passiv durchs verwenden geskillt, wärend Fähigkeiten durch Fraktionen ermöglicht/verstärkt/öfternutzbar werden (skilltree oder ruf händler die Fähigkeiten verkaufen).
+
 
 * Fernkampf (Bögen, Armbrüste)
 
