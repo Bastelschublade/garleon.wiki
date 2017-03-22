@@ -15,6 +15,7 @@
     * [[Fähigkeiten]]
     * [[Skillung]]
 * [[Grafik]]
+    * [[Design]]
     * [[Tiles]]
     * [[Humans]]
     * [[Monster]]
