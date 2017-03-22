@@ -9,6 +9,7 @@
 * [[Welt]]
     * [[Setting]]
     * [[Karte]]
+    * [[Karte bearbeiten]]
 * [[Gameplay]]
     * [[Steuerung]]
     * [[Kampfsystem]]
