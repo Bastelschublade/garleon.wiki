@@ -11,3 +11,5 @@ Für die anderen Animationen reichen in der Regel 4 Frames, mit je nach Kreatur 
 
 Das Pferdemodel lässt sich wegen der Größe im Spritesheet relativ gut erkennen:
 
+![SpriteSheet Horse](https://github.com/sarbot/garleon/blob/master/android/assets/test/horse.png)
+
