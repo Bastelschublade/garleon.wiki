@@ -23,7 +23,7 @@ Vorbereitete Magische Rituale können im Kampf eingesetzt werden. Sie sind mäch
 
 * Wurfwaffen
 
-# Sonstige Fähigkeit
+# Sonstige Talente
 
 * Magische Rituale (andere)
 
