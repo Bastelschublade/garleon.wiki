@@ -8,6 +8,8 @@ Einwende gern frühzeitig das würde evt. Programmieraufwand sparen und weiter P
 
 Ich gehe jetzt erstmal von einer simplen Kontrollersteuerung aus, da sich das ohne Probleme auf die meisten Eingabemethoden Übertragen lässt:
 
+![controller image](https://github.com/sarbot/garleon/blob/master/art/controller.png)
+
 Ein Steuerknüppel für die Richtung (Stufenlos). Bzw: Mouse / Toucharea.
 
 4 digitale Knöpfe zum Aktivieren von Fähigkeiten.  Bzw: Tasten / Buttons (andere Hand)
