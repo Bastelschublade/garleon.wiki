@@ -14,7 +14,7 @@
 * [[Gameplay]]
     * [[Steuerung]]
     * [[Kampfsystem]]
-    * [[Talente|Fähigkeiten]]
+    * [[Talente]]
     * [[Aktionen]]
     * [[Skillung]]
 
