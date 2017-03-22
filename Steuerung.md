@@ -4,7 +4,7 @@ Einwende gern frühzeitig das würde evt. Programmieraufwand sparen und weiter P
 
 
 ***
-** Vorschlag: **
+** Vorschlag:**
 
 Ich gehe jetzt erstmal von einer simplen Kontrollersteuerung aus, da sich das ohne Probleme auf die meisten Eingabemethoden Übertragen lässt:
 
