@@ -1,0 +1,1 @@
+Als erstes brauchen wir natürlich noch einen Namen, damit wir noch etwas Design fürs Game machen können. Wir brauchen Hintergründe, Icons, Ladebalken, Rahmen, Buttons, Schriftarten und natürlich ein grundsätzliches Konzept für Menüführung usw.
