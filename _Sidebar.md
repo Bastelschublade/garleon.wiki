@@ -10,11 +10,14 @@
     * [[Setting]]
     * [[Karte]]
     * [[Karte bearbeiten]]
+
 * [[Gameplay]]
     * [[Steuerung]]
     * [[Kampfsystem]]
-    * [[Fähigkeiten]]
+    * [[Talente|Fähigkeiten]]
+    * [[Aktionen]]
     * [[Skillung]]
+
 * [[Grafik]]
     * [[Design]]
     * [[Tiles]]
