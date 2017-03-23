@@ -1,8 +1,15 @@
+**Immer sehen was so abgeht**
+Habe grad die Projekt-Funktion entdeckt, ist n Superkonzept um TODOs in Gruppen zu verwalten, dort können auch konkrete Ideen gepostet werden, die jemand anderes umsetzen soll, oder gestöbert werden, was noch so anliegt
+
+
 **Flagged Error nach Registrierung:** einfach nen Einzeiler (eng) an das Kontaktformular "please unflag me, im not a robot" dann dauerts min-stunde und es sollte freigeschaltet werden. 
 
 
 **Web Version zum mitverfolgen**
 Solange es noch möglich ist das Spiel als html zu exportieren werde ich gelegentlich eine Webapp hochladen, wo das Spiel zum testen über den Browser gespielt werden kann. Langfristig ist aber eine Installation auf Desktop/Android notwendig fürchte ich.[Zum Spiel...](http://sarbot.de/games/garleon/)
+
+
+****
 
 # Aktuell
 Hab mit Cordt noch einiges geplant lohnt sich auf jeden n Blick aufs Game (neue Karte) und auf Rubrik [[Aktionen]] zu werfen!!!
