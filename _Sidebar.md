@@ -1,4 +1,4 @@
-* [[Home]]
+* [[News]]
 * [[Story]]
     * [[Fraktionen]]
     * [[Namen]]
