@@ -1,12 +1,13 @@
-**Flagged Error nach Registrierung**
-> So wir haben schon mal mit Inhalten losgelegt und die Wiki etwas Strukturiert. Wer nach dem registrieren auf der Seite den Fehler "Flagged User" bekommt einfach auf den Kontakt link und n Einzeiler "Hey, i'm not a Robot please unflagg me." abschicken. Stunde später sollte es spätestens laufen.
+**Flagged Error nach Registrierung:** einfach nen Einzeiler (eng) an das Kontaktformular "please unflag me, im not a robot" dann dauerts min-stunde und es sollte freigeschaltet werden. 
 
 
 **Web Version zum mitverfolgen**
-
 Solange es noch möglich ist das Spiel als html zu exportieren werde ich gelegentlich eine Webapp hochladen, wo das Spiel zum testen über den Browser gespielt werden kann. Langfristig ist aber eine Installation auf Desktop/Android notwendig fürchte ich.[Zum Spiel...](http://sarbot.de/games/garleon/)
 
 # Aktuell
+Hab mit Cordt noch einiges geplant lohnt sich auf jeden n Blick aufs Game (neue Karte) und auf Rubrik [[Aktionen]] zu werfen!!!
+
+# Zusammenfassung
 Das Setting ist eine offene Welt (Inseln / Küste) in der 3 Fraktionen + Wildnis über die Himmelsrichtung verteilt ist. Man soll für jede Fraktion questen können um sich in der jeweiligen Fraktion hochzuarbeiten (Ruf).
 
 Die Fraktionen sind: 
