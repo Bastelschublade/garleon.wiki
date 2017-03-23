@@ -9,4 +9,5 @@ Erste Schätzung -> Beispiel
 Wenn wir annehmen, wir wollen auf maximaler Entfernung 24 Kacheln in maximaler Grafik übereinander sehen können, dann müssen wir in der Höhe mind. eine Auflösung von 24*23p = 720p -> HD haben. Ich denke das ist ein guter erster Richtwert, reinzoomen kann man immer und wenn man noch weiter rauszoomt, verschwimmen dann halt die Details etwas, was denke ich sowieso egal ist weil man nichts mehr erkennt ;). 
 
 Also Spielgrafik erstmal auf HDready quali ... gogogo 
-Ich denke fürs Interface ne höhere Auflösung anzupeilen ist nicht nur Verschwendung sondern würde auch dumm aussehen. 
+Ich denke fürs Interface ne höhere Auflösung anzupeilen ist nicht nur Verschwendung sondern würde auch dumm aussehen.
+Die Breite würde sich aus der Höhe/Breite Ratio ergeben und ist Bildschirmabhängig, so sieht man auf breiten Bildschirmen zwar mehr aber dafür keine Verzerrungen und keine Schwarzen Balken 
