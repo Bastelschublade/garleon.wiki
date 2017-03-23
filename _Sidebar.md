@@ -1,5 +1,5 @@
 * [[Home]]
-    * [[News|Home#News]]
+    * [[News|Home#Aktuell]]
 * [[Story]]
     * [[Fraktionen]]
     * [[Namen]]
