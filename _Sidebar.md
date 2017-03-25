@@ -10,7 +10,9 @@
 * [[Welt]]
     * [[Setting]]
     * [[Karte]]
-    * [[Karte bearbeiten]]
+    * [[Kreaturen]]
+
+* [[Karte bearbeiten]]
 
 * [[Gameplay]]
     * [[Steuerung]]
