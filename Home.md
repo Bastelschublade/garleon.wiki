@@ -12,7 +12,10 @@ Ok die Browserversion hat eine Menge Probleme verursacht, und wird jetzt erstmal
 ****
 
 # Aktuell
-`Hab mit Cordt noch einiges geplant lohnt sich auf jeden n Blick aufs Game (neue Karte) und auf Rubrik [[Aktionen]] zu werfen!!!`
+> Es gibt jetzt eine erste Smartphonesteuerung ein kleiner OnScreen Joystick zum rumlaufen (Stufenlos). Die .apk Datei kann mit dem Handy einfach [heruntergeladen]( garleon/android-debug.apk ) und installiert werden.
+
+> Hab mit Cordt noch einiges geplant lohnt sich auf jeden n Blick aufs Game (neue Karte) und auf Rubrik [[Aktionen]] zu werfen!!!
+
 
 # Zusammenfassung
 Das Setting ist eine offene Welt (Inseln / Küste) in der 3 Fraktionen + Wildnis über die Himmelsrichtung verteilt ist. Man soll für jede Fraktion questen können um sich in der jeweiligen Fraktion hochzuarbeiten (Ruf).
