@@ -6,7 +6,7 @@ Habe grad die Projekt-Funktion entdeckt, ist n Superkonzept um TODOs in Gruppen 
 
 
 **Web Version zum mitverfolgen**
-Solange es noch möglich ist das Spiel als html zu exportieren werde ich gelegentlich eine Webapp hochladen, wo das Spiel zum testen über den Browser gespielt werden kann. Langfristig ist aber eine Installation auf Desktop/Android notwendig fürchte ich.[Zum Spiel...](http://sarbot.de/games/garleon/)
+Ok die Browserversion hat eine Menge Probleme verursacht, und wird jetzt erstmal aufs Abstellgleis gestellt, wenn das Game in die Alpha Phase kommt versuch ichs nochmal ;).
 
 
 ****
@@ -31,7 +31,7 @@ Die Grafik soll in Richtung Neverwinter gehen zumindest was Perspektive und Stil
 Da ich sowieso vollständig mit OpenSource Software arbeite, und wir über etliche lizenzfreie Game grafiken usw. schon ganz gut gerüstet sind, würde ich vorschlagen wir versuchen tatsächlich, komplett auf geklaute musik, grafiken, storyelemente zu verzichten, um die Möglichkeit zu behalten es irgendwann zu veröffentlichen? 
 
 ## GameSaves oder jedesmal von vorne?
-* ich fänd lokale gamesaves gut, ist zwar alles andere als cheatsicher, aber darum gehts ja nicht, so kann man die hin undher schicken, in den richtigen ordner tun und dann mit anderen chars weiter spielen (ein game save pro char)
+* Player als JSON Speichern vorläufig beschlossen. Welt evt. erstmal nicht speichern.
 
 ## Smartphone Version?
 
