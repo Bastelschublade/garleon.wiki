@@ -24,7 +24,7 @@ Zusätzlich zur Fähigkeitenauswahl kann man ja Basiswerte skillen durch Stufena
 
 Habens den "Skilltree" also die Entwicklung des Charakters einmal schematisch aufgemalt:
 
-![skillshema](https://github.com/sarbot/garleon/blob/master/art/photo_2017-03-23_01-24-13.jpg)
+![skillshema](https://github.com/sarbot/garleon/blob/master/upload/actiontree.jpg)
 
 Die Tabelle zeigt exemplarisch Fähigkeiten, die bei den jeweiligen Fraktionen erworben werden können (Kleine Kreise), wenn ausreichend Ruf bei der Fraktion (spezifisches Level) vorhanden ist. Jedesmal wenn ein neues spezifisches Lvl erreicht wird, also im Beispiel die 300 Ruf marke genkackt wird, kann eine neuer Schlüsselskill ausgewählt werden (Vierecke). 
 
