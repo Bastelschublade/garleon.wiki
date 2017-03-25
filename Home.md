@@ -12,7 +12,7 @@ Ok die Browserversion hat eine Menge Probleme verursacht, und wird jetzt erstmal
 ****
 
 # Aktuell
-Hab mit Cordt noch einiges geplant lohnt sich auf jeden n Blick aufs Game (neue Karte) und auf Rubrik [[Aktionen]] zu werfen!!!
+`Hab mit Cordt noch einiges geplant lohnt sich auf jeden n Blick aufs Game (neue Karte) und auf Rubrik [[Aktionen]] zu werfen!!!`
 
 # Zusammenfassung
 Das Setting ist eine offene Welt (Inseln / Küste) in der 3 Fraktionen + Wildnis über die Himmelsrichtung verteilt ist. Man soll für jede Fraktion questen können um sich in der jeweiligen Fraktion hochzuarbeiten (Ruf).
