@@ -2,7 +2,7 @@
 Habe grad die Projekt-Funktion entdeckt, ist n Superkonzept um TODOs in Gruppen zu verwalten, dort können auch konkrete Ideen gepostet werden, die jemand anderes umsetzen soll, oder gestöbert werden, was noch so anliegt
 
 
-**Flagged Error nach Registrierung:** einfach nen Einzeiler (eng) an das Kontaktformular "please unflag me, im not a robot" dann dauerts min-stunde und es sollte freigeschaltet werden. 
+**Flagged Error nach Registrierung:** einfach nen Einzeiler (eng) an das Kontaktformular "please unflag me, im not a robot" dann dauerts max Stunde und es sollte freigeschaltet werden. 
 
 
 **Web Version zum mitverfolgen**
