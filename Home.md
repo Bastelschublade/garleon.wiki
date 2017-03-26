@@ -14,7 +14,7 @@ Ok die Browserversion hat eine Menge Probleme verursacht, und wird jetzt erstmal
 
 # Aktuell
 
-> 3D Designer gesucht! ;) falls jemand bock hat, sich mit nem coolen 3D-Animationsprogramm auseinanderzusetzen, kann ich nur wärmstens Blender empfehlen. Ich hab zwar noch nicht damit gearbeitet, es ist aber in der Community etabliert, es ist OpenSource und ich habe schon einige vorlagen für Charaktere im Internet gefunden. Also falls jemand Bock hat sich ein/zwei Tutorials anzuschauen und es mal Auszuprobieren wäre nice.
+> 3D Designer gesucht! ;) falls jemand bock hat, sich mit nem coolen 3D-Animationsprogramm auseinanderzusetzen, kann ich nur wärmstens Blender empfehlen. Ich hab zwar noch nicht damit gearbeitet, es ist aber in der Community etabliert, es ist OpenSource und ich habe schon einige vorlagen für Charaktere im Internet gefunden. Also falls jemand Bock hat sich ein/zwei Tutorials anzuschauen und es mal Auszuprobieren wäre nice. Es ist nicht so schwer wie es sich anhört und warscheinlich wesentlich einfacher zu bedienen als Photoshop und Co.
 
 > Es gibt jetzt eine erste Smartphonesteuerung ein kleiner OnScreen Joystick zum rumlaufen (Stufenlos). Die .apk Datei kann mit dem Handy einfach [heruntergeladen]( garleon/android-debug.apk ) und installiert werden.
 
