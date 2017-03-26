@@ -5,9 +5,6 @@ Habe grad die Projekt-Funktion entdeckt, ist n Superkonzept um TODOs in Gruppen 
 **Flagged Error nach Registrierung:** einfach nen Einzeiler (eng) an das Kontaktformular "please unflag me, im not a robot" dann dauerts max Stunde und es sollte freigeschaltet werden. 
 
 
-**Web Version zum mitverfolgen**
-Ok die Browserversion hat eine Menge Probleme verursacht, und wird jetzt erstmal aufs Abstellgleis gestellt, wenn das Game in die Alpha Phase kommt versuch ichs nochmal ;).
-
 
 ****
 
