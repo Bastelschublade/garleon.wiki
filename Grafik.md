@@ -1,3 +1,7 @@
+Wer auch immer sich aufs 3D Arbeiten stürzt kann hier auf nem fertigen menschen aufbauen, der für verschiedene NPCs nurnoch anders "angemalt" werden müsste:
+http://opengameart.org/content/base-human-models-low-poly
+
+
 # Perspektive
 Für ein RPG fänd ich eine einfache Draufsicht wie bei Pokemon oder GTA2 in Ordnung, cooler fände ich aber ne isometrische Ansicht also diagonale Kacheln, die eine Perspektive vortäuschen allerdings ohne die Kamera frei zu schwenken. Vom Style her ziemlich cool fänd ich sowas:
 http://flarerpg.org/
