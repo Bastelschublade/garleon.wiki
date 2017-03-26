@@ -13,4 +13,5 @@ Autoren die für additional Artwork erwähnt werden sollten:
 
 * Clint Bellanger (Flare maintainer) - http://opengameart.org/users/clint-bellanger
 * Bleed's Game Art - http://remusprites.carbonmade.com
+* http://opengameart.org/users/varkalandar
 
