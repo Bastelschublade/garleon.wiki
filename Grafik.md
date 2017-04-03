@@ -9,7 +9,7 @@ Ich habe mich jetzt auf ne lowHD Auflösung festgelegt. Denke das ist der beste 
 * Mobs 128x128
 * Icons (equip/actions) 32x32
 * Schriftgrößen ??? (bitmapfonts)
-* 
+* Logo 512x512 (+ kleinere)
 
 # Perspektive
 Isometrische Ansicht also diagonale Kacheln, die eine Perspektive vortäuschen allerdings ohne die Kamera frei zu schwenken. Als Style und Grafik inspiration:
