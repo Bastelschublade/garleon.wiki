@@ -7,7 +7,7 @@ Ich habe mich jetzt auf ne lowHD Auflösung festgelegt. Denke das ist der beste 
 * Tiles 64x32
 * Charaktere 256x256
 * Mobs 128x128
-* Icons (equip/actions) 32x32
+* Icons (equip/actions) 32x32 und 60x60
 * Schriftgrößen ??? (bitmapfonts)
 * Logo 512x512 (+ kleinere)
 
