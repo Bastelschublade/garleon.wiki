@@ -1,11 +1,19 @@
 Wer auch immer sich aufs 3D Arbeiten stürzt kann hier auf nem fertigen menschen aufbauen, der für verschiedene NPCs nurnoch anders "angemalt" werden müsste:
 http://opengameart.org/content/base-human-models-low-poly
 
+# Auflösung
+Ich habe mich jetzt auf ne lowHD Auflösung festgelegt. Denke das ist der beste Kompromiss aus Performance/Speicherplatz und Grafik. Dazu Sinnvolle Auflösungen für Grafiken sind in Pixeln (breite x höhe):
+
+* Tiles 64x32
+* Charaktere 256x256
+* Mobs 128x128
+* Icons (equip/actions) 32x32
+* Schriftgrößen ??? (bitmapfonts)
+* 
 
 # Perspektive
-Für ein RPG fänd ich eine einfache Draufsicht wie bei Pokemon oder GTA2 in Ordnung, cooler fände ich aber ne isometrische Ansicht also diagonale Kacheln, die eine Perspektive vortäuschen allerdings ohne die Kamera frei zu schwenken. Vom Style her ziemlich cool fänd ich sowas:
+Isometrische Ansicht also diagonale Kacheln, die eine Perspektive vortäuschen allerdings ohne die Kamera frei zu schwenken. Als Style und Grafik inspiration:
 http://flarerpg.org/
-Allerdings wäre ein Spiel in der Grafik nicht so einfach als Browsergame umzusetzen eher als installierbares Spiel für PC / Handy
 
 # Design
 Soll die Grafik komplett selbst gemacht sein? Oder auf freien Models aufbauen zB sowas:
