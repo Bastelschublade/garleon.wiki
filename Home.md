@@ -15,7 +15,7 @@ Habe grad die Projekt-Funktion entdeckt, ist n Superkonzept um TODOs in Gruppen 
 
 > 3D Designer gesucht! ;) falls jemand bock hat, sich mit nem coolen 3D-Animationsprogramm auseinanderzusetzen, kann ich nur wärmstens [Blender](https://www.blender.org/) empfehlen. Ich hab zwar noch nicht damit gearbeitet, es ist aber in der Community etabliert, es ist OpenSource und ich habe schon einige vorlagen für Charaktere im Internet gefunden. Also falls jemand Bock hat sich ein/zwei Tutorials anzuschauen und es mal Auszuprobieren wäre nice. Es ist nicht so schwer wie es sich anhört und warscheinlich wesentlich einfacher zu bedienen als Photoshop und Co.
 
-> Es gibt jetzt eine erste Smartphonesteuerung ein kleiner OnScreen Joystick zum rumlaufen (Stufenlos). Die .apk Datei kann mit dem Handy einfach [heruntergeladen]( garleon/android-debug.apk ) und installiert werden.
+> Es gibt jetzt eine erste Smartphonesteuerung ein kleiner OnScreen Joystick zum rumlaufen (Stufenlos). Die .apk Datei kann mit dem Handy einfach [heruntergeladen]( https://github.com/sarbot/garleon/blob/master/upload/garleon-v0.apk ) und installiert werden.
 
 
 > Hab mit Cordt noch einiges geplant lohnt sich auf jeden n Blick aufs Game (neue Karte) und auf Rubrik [[Aktionen]] zu werfen!!!
