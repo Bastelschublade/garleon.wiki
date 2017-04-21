@@ -9,7 +9,7 @@ Ein NPC hat zunächst folgende grundlegende Eigenschaften um ihn erstellen zu k�
 
 
 # Dialoge
-Dann müssen wir uns noch ein gutes Konzept zum schreiben der Dialoge überlegen. Dabei müssen natürlich verschiedene Antworten die das Gespräch verschieden weiterleiten möglich sein. Jede Antwortmögl. kann ein mindestlevel an Gunst oder anderer Eigenschaften als vorraussetzung fordern. Auch sollten aktive antworten (bestechen / bedrohen etc) möglich sein die entsprechend kenntlich gemacht werden sollten. 
+Dann müssen wir uns noch ein gutes Konzept zum schreiben der Dialoge überlegen. Dabei müssen natürlich verschiedene Antworten die das Gespräch verschieden weiterleiten möglich sein. Jede Antwortmögl. kann ein mindestlevel an Gunst oder anderer Eigenschaften als vorraussetzung fordern. Auch sollten aktive antworten (bestechen / bedrohen etc) möglich sein die entsprechend kenntlich gemacht werden sollten. Neben der Gunst sollten auch spieler ruf/ges level sowie der relative ruf für eine fraktion abgefragt werden können, sodass Texte und Antwortmöglichkeiten auch Ruf und Stufen abhängig sein können.  
 
 
 Ein paar Möglichkeiten zur NPC Entwicklung:
