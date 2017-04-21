@@ -13,6 +13,6 @@ Dreispalten-Layout: Links wichtige Übersicht mit Spieler Info und Menüstruktur
 In der Mitte kommt man schlechter ran, springt aber ins Auge, deshalb würde ich dort nähere Infos zu den rechts ausgewählten Items und Questtexte etc. anzeigen. Hier mal ein Entwurf (es geht erstmal ums Layout das Design ist nur hingeklatscht, wobei mir die Farben garnicht sooo schlecht gefallen). 
 
 ![Rucksack Screenshot](https://github.com/sarbot/garleon/blob/master/upload/ui-equip.png)
-![Rucksack Screenshot](https://github.com/sarbot/garleon/blob/master/upload/ui-actions.png)
-![Rucksack Screenshot](https://github.com/sarbot/garleon/blob/master/upload/ui-quest.png)
-
+![Actions Screenshot](https://github.com/sarbot/garleon/blob/master/upload/ui-actions.png)
+![Quests Screenshot](https://github.com/sarbot/garleon/blob/master/upload/ui-quest.png)
+![Dialog Screenshot](https://github.com/sarbot/garleon/blob/master/upload/ui-dialog.png)
