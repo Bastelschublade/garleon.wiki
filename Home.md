@@ -10,8 +10,12 @@ Habe grad die Projekt-Funktion entdeckt, ist n Superkonzept um TODOs in Gruppen 
 
 
 # Aktuell
+> Menüführung und Interfacelayout hab ich noch etwas weiter gesponnen und versucht durch ein drei Spaltenlayout links/rechts zur Bedienung mit dem Daumen in der Mitte Informationen, Übersichtlichkeit und Bedienbarkeit zu vereinbaren. Screenshots, Erklärungen und gern eure Meinung im Kapitel [Interface].
+
+> Schlagen verursacht nun Schaden dabei werden alle Monster getroffen die im Radius und etwa in Blickrichtung sind. Durch vergrößern der Reichweite und des Winkels kann so auf AOE spezialisiert werden statt auf Schaden. Außerdem hab ich floating Text programmiert, dass man schonmal sieht, wieviel Schaden man macht. Ist wie immer n Entwurf ohne Rücksicht aufs Design.
+
 > Hier mal n screenshot vom Startpunkt des aktuellen Spielvortschrittes. Neueste Errungenschaften sind Zuschlagen (noch ohne Schaden), Hintergrundmusik, Soundeffekt beim Angriff, Lebensbalken über Gegnern.
-![screenshot](https://github.com/sarbot/garleon/blob/master/upload/screenshot.png)
+[Screenshot](https://github.com/sarbot/garleon/blob/master/upload/screenshot.png)
 
 > 3D Designer gesucht! ;) falls jemand bock hat, sich mit nem coolen 3D-Animationsprogramm auseinanderzusetzen, kann ich nur wärmstens [Blender](https://www.blender.org/) empfehlen. Ich hab zwar noch nicht damit gearbeitet, es ist aber in der Community etabliert, es ist OpenSource und ich habe schon einige vorlagen für Charaktere im Internet gefunden. Also falls jemand Bock hat sich ein/zwei Tutorials anzuschauen und es mal Auszuprobieren wäre nice. Es ist nicht so schwer wie es sich anhört und warscheinlich wesentlich einfacher zu bedienen als Photoshop und Co.
 
