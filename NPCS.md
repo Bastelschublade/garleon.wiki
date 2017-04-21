@@ -21,6 +21,6 @@ Ein paar Möglichkeiten zur NPC Entwicklung:
 Ich denke da wir alle nur begrenzt zeit haben, wäre sich mit Option2 in der Mitte zu treffen Irgendwie am Sinnigsten. 
 Wenn ich einen Npc und die Dialoge entworfen, erstellt und programmiert habe, werde ich versuchen mal so ein Beispiel umzusetzen:
 
-![Dialog Diagramm](https://github.com/sarbot/garleon/blob/master/upload/screenshot.png)
+![Dialog Diagramm](https://github.com/sarbot/garleon/blob/master/upload/dialog.png)
 
 
