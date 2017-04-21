@@ -1,5 +1,9 @@
-**Immer sehen was so abgeht**
-Habe grad die Projekt-Funktion entdeckt, ist n Superkonzept um TODOs in Gruppen zu verwalten, dort können auch konkrete Ideen gepostet werden, die jemand anderes umsetzen soll, oder gestöbert werden, was noch so anliegt
+** Übersicht **
+Die (neusten) [Änderungen im Wiki kann man sich hier ansehen](https://github.com/sarbot/garleon/wiki/_history). So kann man direkt sehen, wer wann wo was geändert hat. 
+
+Aufgaben die noch ausstehen befinden sich in der [Rubrik Projekte/Aufgaben](https://github.com/sarbot/garleon/projects/2). Würde mich freuen, wenn sich da jemand was raussucht, kann per dragndrop verschoben werden, sind nur Stichworte details können dann besprochen werden.
+
+Wenn ich grundlegende Fortschritte in der Programmierung mache poste ich sie hier drunter im Bereich Aktuell, um alle auf dem laufenden zu halten, da warsch keiner die code commits liest.
 
 ****
 
