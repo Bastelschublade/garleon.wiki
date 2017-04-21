@@ -10,7 +10,7 @@ Habe grad die Projekt-Funktion entdeckt, ist n Superkonzept um TODOs in Gruppen 
 
 
 # Aktuell
-> Menüführung und Interfacelayout hab ich noch etwas weiter gesponnen und versucht durch ein drei Spaltenlayout links/rechts zur Bedienung mit dem Daumen in der Mitte Informationen, Übersichtlichkeit und Bedienbarkeit zu vereinbaren. Screenshots, Erklärungen und gern eure Meinung im Kapitel [Interface].
+> Menüführung und Interfacelayout hab ich noch etwas weiter gesponnen und versucht durch ein drei Spaltenlayout links/rechts zur Bedienung mit dem Daumen in der Mitte Informationen, Übersichtlichkeit und Bedienbarkeit zu vereinbaren. Screenshots, Erklärungen und gern eure Meinung im Kapitel [[Interface]].
 
 > Schlagen verursacht nun Schaden dabei werden alle Monster getroffen die im Radius und etwa in Blickrichtung sind. Durch vergrößern der Reichweite und des Winkels kann so auf AOE spezialisiert werden statt auf Schaden. Außerdem hab ich floating Text programmiert, dass man schonmal sieht, wieviel Schaden man macht. Ist wie immer n Entwurf ohne Rücksicht aufs Design.
 
