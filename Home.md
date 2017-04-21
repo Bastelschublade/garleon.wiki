@@ -1,4 +1,4 @@
-** Übersicht **
+# Übersicht
 Die (neusten) [Änderungen im Wiki kann man sich hier ansehen](https://github.com/sarbot/garleon/wiki/_history). So kann man direkt sehen, wer wann wo was geändert hat. 
 
 Aufgaben die noch ausstehen befinden sich in der [Rubrik Projekte/Aufgaben](https://github.com/sarbot/garleon/projects/2). Würde mich freuen, wenn sich da jemand was raussucht, kann per dragndrop verschoben werden, sind nur Stichworte details können dann besprochen werden.
