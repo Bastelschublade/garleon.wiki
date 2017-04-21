@@ -7,6 +7,7 @@
     * [[Fraktionen]]
     * [[Namen]]
     * [[NPCS]]
+      * [[Guidi Lancone]]
       * [[Geldor Fuxfell]]
       * [[Drachenlord]]
       * [[Sonstige]]
