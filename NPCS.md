@@ -12,6 +12,7 @@ Ein NPC hat zunächst folgende grundlegende Eigenschaften um ihn erstellen zu k�
 Dann müssen wir uns noch ein gutes Konzept zum schreiben der Dialoge überlegen. Dabei müssen natürlich verschiedene Antworten die das Gespräch verschieden weiterleiten möglich sein. Jede Antwortmögl. kann ein mindestlevel an Gunst oder anderer Eigenschaften als vorraussetzung fordern. Auch sollten aktive antworten (bestechen / bedrohen etc) möglich sein die entsprechend kenntlich gemacht werden sollten. Neben der Gunst sollten auch spieler ruf/ges level sowie der relative ruf für eine fraktion abgefragt werden können, sodass Texte und Antwortmöglichkeiten auch Ruf und Stufen abhängig sein können.  
 
 
+# NPC Erstellen
 Ein paar Möglichkeiten zur NPC Entwicklung:
 1. NPC's hardcoden. Dass bedeutet, ich programmiere jeden NPC's einzeln, bzw. passe bereits erstellte NPC's an.
 2. NPC files. Wir überlegen uns eine Struktur mithilfe dessen wir NPC's als textdateien schreiben können, die automatisch ausgelesen und ins spiel eingebaut werden können. Damit stünde jedem frei auch selbstständig weitere NPC's zu erstellen, die auf Knopfdruck ins Spiel befördert werden können. (Erfordert allerdings mehr Programmieraufwand)
