@@ -25,3 +25,4 @@ Wenn ich einen Npc und die Dialoge entworfen, erstellt und programmiert habe, we
 ![Dialog Diagramm](https://github.com/sarbot/garleon/blob/master/upload/dialog.png)
 
 
+XML
