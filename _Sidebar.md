@@ -9,6 +9,7 @@
     * [[NPCS]]
       * [[Guidi Lancone]]
       * [[Geldor Fuxfell]]
+      * [[Renas sein Pirat]]
       * [[Drachenlord]]
       * [[Sonstige]]
 
