@@ -25,4 +25,23 @@ Wenn ich einen Npc und die Dialoge entworfen, erstellt und programmiert habe, we
 ![Dialog Diagramm](https://github.com/sarbot/garleon/blob/master/upload/dialog.png)
 
 
-XML
+Das könnte in XML so aussehen:
+`
+<npc id='1' name='Dummer Dummy'>
+
+<dialog id='1'>
+  <text>
+    Hallo, #player! Was kann ich für euch tun?
+  </text>
+  <option condition="True" nextDialogue='2'>
+    Verily! Naught could be better than slaying thy verminous foes. Ten ratty
+    carcasses shall I bring unto thee.
+  </text>
+  <response condition="rats_left_in_world() < 10" nextDialogue='3'>
+    Nay, brother! Had thou but ten rats remaining, my sword would be thine,
+    but tis not to be.
+  </response>
+</dialog>
+
+</npc>
+`
