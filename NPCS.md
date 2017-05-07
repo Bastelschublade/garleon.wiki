@@ -27,7 +27,7 @@ Wenn ich einen Npc und die Dialoge entworfen, erstellt und programmiert habe, we
 
 Das könnte in XML so aussehen:
 
-    <npc id='1' name='Dummer Dummy'>
+    <npc id='1' name='Dummer Dummy' texture='bewohner1'>
 
       <dialog id='1'>
         <text>
