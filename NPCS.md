@@ -31,14 +31,51 @@ Das könnte in XML so aussehen:
 
       <dialog id='1'>
         <text>
-        Hallo, #player! Was kann ich für euch tun?
+          Wilkommen, #name, Was kann ich für euch tun?
         </text>
-        <option condition="True" nextDialogue='2'>
-        Habt Ihr etwas zu Essen für mich?
+        <option next='2'>
+          Ich möchte Handeln.
         </option>
-        <option condition="rats_left_in_world() < 10" nextDialogue='3'>
-        Was gibts so neues in der Stadt?
+        <option contidtion='catunnamed' next='3'>
+          Was gibt es so neues in der Stadt?
         </option>
-        </dialog>
+      </dialog>
+
+      <dialog id='2' type='trade'>
+        <store>
+          <item id='99'>
+          <item id='25'>
+        </store>
+        <option action='quit' next='0'>
+          Bis zum nächstenmal.
+        </option>
+      </dialog>
+
+      <dialog id='3'>
+        <text>
+          Meine Katze Ulla hat Junge bekommen. Man sind die süß, habt ihr eine Idee, wie ich eins der Jungen nennen soll?
+        </text>
+        <option action='nameCat' var='Hauke' next='4'>
+          Hauke wäre ein schöner Name.
+        </option>
+        <option action='nameCat' var='Jimmy' next='4'>
+          Wie wäre es mit Jimmy.
+        </option>
+        <option action='nameCat' var='Dieter' next='4'>
+          Ich würde die Katze Dieter nennen.
+        </option>
+      </dialog>
+
+      <dialog id='4'>
+        <text>
+          Danke so werde ich meine Katze nennen!
+        <text>
+        <options next='1'>
+           Kein Problem, aber eine Sache wäre da noch...
+        </options>
+        <options action='quit' next='0'>
+           Nicht der Rede Wert. Bis Bald.
+        </option>
+      </dialog>
 
     </npc>
