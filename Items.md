@@ -11,3 +11,6 @@ Zwei Waffen: Nahkampf (Schwert) und Fernkampf (Pistole), von mir aus, können di
 Hier sind alle 60px Icons, die ich zusammengesammelt und zugeschnitten habe, weitere gibt es in 32 und ein paar wenige in 128px versionen...
 
 ![icons 60px example](https://github.com/sarbot/garleon/blob/master/upload/interface/icons60.png)
+
+Hier die 32px Icons:
+![icons 32px example](https://github.com/sarbot/garleon/blob/master/upload/icons32.png)
