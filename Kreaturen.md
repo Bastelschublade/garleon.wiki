@@ -8,3 +8,7 @@ Vorhandene Models:
 * Wolf
 
 ![examples](https://github.com/sarbot/garleon/blob/master/upload/creatures.png)
+
+Einen Goblin gibt es inzwischen auch schon.
+Ich habe noch etwas gescriptet und Kreaturen können in Zukunft ganz einfach per Karteneditor hinzugefügt werden. Auch kann ein Bereich wo sie random hin und her laufen oder ein Weg den sie hinundher wandern ausgewählt werden. Wie genau die Kreaturen einzufügen sind steht im Abschnitt [[Karte#Kreaturen]].
+Hier wird aber eine Tabelle mit Auswahlmöglichkeiten folgen.
