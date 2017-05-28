@@ -21,5 +21,8 @@ Ist die Karte fertig bearbietet, kann sie (evt. kP ob das auch von anderen accs 
 
 # Erstellen einer neuen Karte
 
+Zum erstellen einer neuen Karte kann am einfachsten die aktuelle Karte (im gleichen Verzeichnis) unter einem anderem Namen gespeichert werden. Im sourcecode muss dann in der Datei screens/PlayScreen.java der alte Dateiname gefunden (base.tmx oder so) und durch den neuen Namen ersetzt werden. 
+Ansonsten kann auch einfach die komplette Karte lokal gelöscht und neu gestaltet werden, solange die Version nicht ins Repo geladen wird, was glaub ich außer mir eh keiner tut ;)
 
+Später könnte ich eine Basiskarte erstellen sozusagen ein leeres Feld mit allen Voreinstellungen damit man daraus direkt losbasteln kann. Aber solange keiner Karten gestaltet sehe ich noch keinen Grund dazu.
 
