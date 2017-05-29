@@ -33,7 +33,7 @@ Um Kreaturen hinzuzufügen muss in der Ebene "creatureObjects" (Die Ebenen befin
 
 ## Schritt für Schritt mit Bild:
 
-!(https://github.com/sarbot/garleon/blob/master/upload/createmob.jpg)
+![scrennshot](https://github.com/sarbot/garleon/blob/master/upload/createmob.jpg)
 
 1. Mit dem Polygon(Vieleck)-Werkzeug ein Gebiet zeichnen, in dem sich der Mob bewegen darf. 
 
