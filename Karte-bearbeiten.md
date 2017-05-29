@@ -26,3 +26,25 @@ Ansonsten kann auch einfach die komplette Karte lokal gelöscht und neu gestalte
 
 Später könnte ich eine Basiskarte erstellen sozusagen ein leeres Feld mit allen Voreinstellungen damit man daraus direkt losbasteln kann. Aber solange keiner Karten gestaltet sehe ich noch keinen Grund dazu.
 
+
+# Hinzufügen von Kreaturen
+
+Um Kreaturen hinzuzufügen muss in der Ebene "creatureObjects" (Die Ebenen befinden sich rechts, nicht makiert) ein Polygon hinzugefügt werden. Der Mob läuft dann die Eckpunkte des Polygons in zufälliger Reihenfolge ab und wartet eine zufällige Zeit an jeder Ecke, damit die Bewegung spontan Aussieht.
+
+## Schritt für Schritt mit Bild:
+
+!(https://github.com/sarbot/garleon/blob/master/upload/createmob.jpg)
+
+1. Mit dem Polygon(Vieleck)-Werkzeug ein Gebiet zeichnen, in dem sich der Mob bewegen darf. 
+
+2. Auf folgendes ist zu achten: Es muss in der richtigen Ebene gezeichnet werden! Das Vieleck muss zwischen 3 und 8 Ecken haben. Es muss vollständig konkav sein wie normale Drei- Vier- und Fünfecke usw. Innenecken wie bei einem Stern führen zu Problemen.
+
+3. Es kann bzw. sollte ein Name für den Mob angelegt werden, der vorerst nur zur Organisation und wiedererkennung dient. Aber ein Name ist erfahrungsgemäß einfacher zuzuordnen und zu merken als eine Zahl.
+
+4. Dem Vieleck werden zusätzliche Eigenschaften gegeben. Mindestens erforderlich sind "level" (ohne " " und klein geschrieben) als Typ kann "int" ausgewählt bleiben, dass bedeutet, dass es sich um eine Zahl handelt (es sollte 1 oder größer eingetragen werden) 
+
+5. und die Eigenschaft "creaturetype" zu der ein "string" also Text gehört. Der Text muss exakt der bezeichnung der Kreatur entsprechen (TODO: vgl. Tabelle / verlinken). zB "goblin".
+
+6. Die Eigenschaft "Drehung" sollte immer auf 0 stehen, da sie vom Spiel ignoriert wird. Wenn sie nicht auf 0 steht, ist der Mob evt. im Spiel woanders als es im Editor aussieht. Die Objekte können durch bewegen der einzelnen Punkte gedreht werden. (TODO: Drehung ins Game implementieren)
+
+7. Um bestehende Kreaturen zu bearbeiten können sie mit dem Objektgreifer Ausgewählt und zB vergrößert oder copy/pasted werden. Mit dem Punktwerkzeug lassen sich die einzelnen Eckpunkte anpassen.
