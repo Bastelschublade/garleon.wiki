@@ -15,3 +15,5 @@ Ich habe noch etwas gescriptet und Kreaturen können in Zukunft ganz einfach per
 | ID | Name | Klasse | Avatar | Spreadsheet | Animationen | Bemerkung |
 |----|------|--------|--------|-------------|--------------|-----------|
 |  1 | Goblin | Human |  |  |  | Implementiert |
+| 2 | Oger | Human | | | | In Arbeit |
+| 3 | Orc | Human | | | | In Arbeit |
