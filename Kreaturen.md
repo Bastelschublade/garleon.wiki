@@ -17,3 +17,4 @@ Ich habe noch etwas gescriptet und Kreaturen können in Zukunft ganz einfach per
 |  1 | Goblin | Human |  |  |  | Implementiert |
 | 2 | Oger | Human | | | | In Arbeit |
 | 3 | Orc | Human | | | | In Arbeit |
+| 4 | Troll | Human | | | | noch nicht |
