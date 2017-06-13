@@ -9,6 +9,9 @@ Wenn ich grundlegende Fortschritte in der Programmierung mache poste ich sie hie
 
 
 # Aktuell
+> Vorschläge für die Lautstärke einstellungen?
+[[http://imgur.com/gallery/XOT47]]
+
 >  Was haltet ihr von der Idee, dass man bei jedem NPC soetwas wie "Gunst" hat, und wenn man den zB bedroht, bestechen oder überzeugen will und es fehlschlägt sinkt man in der gunst, wenn gunst zu low ist, kann man bestimmte dinge nicht mehr tun (es kann gunst oft dauerhaft durch geschenke  erkauft werden könnte ja je nach fraktion/charakter versch sein, Waren/ Geld / Xp). Erledigen von quests/gefallen/spenden ruf allgemein etc. können die Gunst natürlich beeinflussen. Aber das würde dem Spiel vielleicht noch eine witzige nebenkomponente geben, händler könnten auch bei höherer Gunst bessere Preise geben etc.
 
 > Menüführung und Interfacelayout hab ich noch etwas weiter gesponnen und versucht durch ein drei Spaltenlayout links/rechts zur Bedienung mit dem Daumen in der Mitte Informationen, Übersichtlichkeit und Bedienbarkeit zu vereinbaren. Screenshots, Erklärungen und gern eure Meinung im Kapitel [[Interface]].
